@@ -8,7 +8,7 @@ Stable tag: 1.3.3
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-Browse documents in nested, drag-and-drop-organized folders, shown on your site with a block or shortcode. No custom database tables.
+Document library with nested folders, drag-and-drop upload and a search box, shown on your site with a block or shortcode. No custom database tables.
 
 == Description ==
 
@@ -173,6 +173,7 @@ Administrators, editors and authors, plus any user you give access on their prof
 4. Editing a folder: name, place in the tree, and whether everyone or only logged-in users can see it.
 5. Editing a document: name, description, and replacing the file with a new version without breaking links.
 6. The Document library block and its settings in the block editor.
+7. Searching the library: it finds documents by name and description in the open folder and all folders below it, and shows which folder each one is in.
 
 == Changelog ==
 
