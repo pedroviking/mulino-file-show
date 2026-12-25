@@ -147,7 +147,7 @@ Not by default. Deleting a document moves it to the trash (**File Show > All doc
 Take a copy first with **Export as ZIP** on the File Show screen. This can't be undone, and links to the files from posts and pages will stop working.
 
 1. Under **Settings > Media**, tick "Also delete its file from the Media Library".
-2. Go to **File Show > All documents**, tick the box at the top of the list, choose **Move to Trash** under Bulk actions and click **Apply**. If you have many documents, raise "Number of items per page" under Screen Options first.
+2. Open **All documents** in the File Show menu. Use this list, not the File Show screen itself, which only selects the documents in the open folder. Tick the box at the top of the list, choose **Move to Trash** under Bulk actions and click **Apply**. If you have many documents, raise "Number of items per page" under Screen Options first.
 3. Click **Trash** above the list, then **Empty Trash**. The documents and their files, including older versions, are deleted. A file that another document still uses is kept.
 4. To remove the folders too, tick "Also delete all documents and folders" under **Settings > Media** and delete the plugin on the Plugins screen.
 
