@@ -142,6 +142,15 @@ By default nothing: your documents and folders stay in the database, so you can 
 
 Not by default. Deleting a document moves it to the trash (**File Show > All documents > Trash**), and the file stays in the Media Library. If you want the file deleted too, tick "Also delete its file from the Media Library" under **Settings > Media**. The file, and any older versions of it, is then deleted when the document is deleted permanently from the trash, which WordPress also does by itself after 30 days.
 
+= How do I remove all documents, including their files? =
+
+Take a copy first with **Export as ZIP** on the File Show screen. This can't be undone, and links to the files from posts and pages will stop working.
+
+1. Under **Settings > Media**, tick "Also delete its file from the Media Library".
+2. Go to **File Show > All documents**, tick the box at the top of the list, choose **Move to Trash** under Bulk actions and click **Apply**. If you have many documents, raise "Number of items per page" under Screen Options first.
+3. Click **Trash** above the list, then **Empty Trash**. The documents and their files, including older versions, are deleted. A file that another document still uses is kept.
+4. To remove the folders too, tick "Also delete all documents and folders" under **Settings > Media** and delete the plugin on the Plugins screen.
+
 = How do I hide documents from the public? =
 
 Click the pencil next to a folder on the **File Show** screen and choose "Only logged-in users". The folder, its subfolders and their documents are then left out of the library and its search for visitors who aren't logged in, and the links to the documents ask them to log in. To hide the whole library, turn on "Only for logged-in users" on the block, or use `logged_in_only="yes"`.
